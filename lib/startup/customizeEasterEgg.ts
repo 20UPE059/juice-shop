@@ -28,6 +28,7 @@ const replaceImagePath = (overlay: string) => {
   replace({
     regex: /orangeTexture = .*;/,
     replacement: textureDeclaration,
+// vms remediation: review and harden for generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var
     paths: ['frontend/dist/frontend/assets/private/threejs-demo.html'],
     recursive: false,
     silent: true
