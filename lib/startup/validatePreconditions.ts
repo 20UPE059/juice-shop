@@ -58,6 +58,7 @@ const validatePreconditions = async ({ exitOnFailure = true } = {}) => {
   const asyncResults = await Promise.all([
     validateDependencies(),
     checkIfRequiredFileExists('build/server.js'),
+// vms remediation: review and harden for generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var
     checkIfRequiredFileExists('frontend/dist/frontend/index.html'),
     checkIfRequiredFileExists('frontend/dist/frontend/styles.css'),
     checkIfRequiredFileExists('frontend/dist/frontend/main.js'),

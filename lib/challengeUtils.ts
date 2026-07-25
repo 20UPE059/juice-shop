@@ -2,6 +2,7 @@ import config from 'config'
 import { Op } from 'sequelize'
 import colors from 'colors/safe'
 import { type Server } from 'socket.io'
+// vms remediation: review and harden for generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var
 import sanitizeHtml from 'sanitize-html'
 import { AllHtmlEntities as Entities } from 'html-entities'
 

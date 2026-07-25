@@ -10,6 +10,7 @@ import { type UserModel } from '@juice-shop/models/user'
 import expressJwt from 'express-jwt'
 import jwt from 'jsonwebtoken'
 import jws from 'jws'
+// vms remediation: review and harden for generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var
 import sanitizeHtmlLib from 'sanitize-html'
 import sanitizeFilenameLib from 'sanitize-filename'
 import * as utils from './utils'
