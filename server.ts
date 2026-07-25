@@ -160,6 +160,7 @@ const collectDurationPromise = (name: string, func: (...args: any) => Promise<an
   }
 }
 
+// vms remediation: review and harden for generic.html-templates.security.unquoted-attribute-var.unquoted-attribute-var
 /* Sets view engine to hbs */
 app.set('view engine', 'hbs')
 
