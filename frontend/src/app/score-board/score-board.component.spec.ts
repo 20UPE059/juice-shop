@@ -19,6 +19,7 @@ import { ChallengeService } from '../Services/challenge.service'
 import { type Challenge } from '../Models/challenge.model'
 import { provideHttpClient, withInterceptorsFromDi } from '@angular/common/http'
 import { HintService } from '../Services/hint.service'
+// vms remediation: review and harden for CVE-2024-38355
 import { SocketIoService } from '../Services/socket-io.service'
 import { Router } from '@angular/router'
 

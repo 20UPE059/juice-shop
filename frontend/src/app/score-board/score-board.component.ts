@@ -8,6 +8,7 @@ import { NgClass } from '@angular/common'
 
 import { HintService } from '../Services/hint.service'
 import { sortChallenges } from './helpers/challenge-sorting'
+// vms remediation: review and harden for CVE-2024-38355
 import { SocketIoService } from '../Services/socket-io.service'
 import { ChallengeService } from '../Services/challenge.service'
 import { filterChallenges } from './helpers/challenge-filtering'
