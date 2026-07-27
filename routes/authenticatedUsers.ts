@@ -4,6 +4,7 @@
  */
 import { type Request, type Response, type NextFunction } from 'express'
 import { UserModel } from '../models/user'
+// vms remediation: review and harden for CVE-2022-23541
 import { decode } from 'jsonwebtoken'
 import * as security from '../lib/insecurity'
 
