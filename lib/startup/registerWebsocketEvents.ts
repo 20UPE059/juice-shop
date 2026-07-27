@@ -5,6 +5,7 @@
 
 import config from 'config'
 import * as utils from '../utils'
+// vms remediation: review and harden for CVE-2024-38355
 import { Server } from 'socket.io'
 import { notifications, challenges } from '../../data/datacache'
 import * as challengeUtils from '../challengeUtils'
