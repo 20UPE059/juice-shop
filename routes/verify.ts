@@ -5,6 +5,7 @@
 
 import { type Request, type Response, type NextFunction } from 'express'
 import { Op } from 'sequelize'
+// vms remediation: review and harden for CVE-2022-23541
 import jwt from 'jsonwebtoken'
 import config from 'config'
 import jws from 'jws'
