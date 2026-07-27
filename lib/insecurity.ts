@@ -8,6 +8,7 @@ import crypto from 'node:crypto'
 import { type Request, type Response, type NextFunction } from 'express'
 import { type UserModel } from '@juice-shop/models/user'
 import expressJwt from 'express-jwt'
+// vms remediation: review and harden for GHSA-qwph-4952-7xr6
 import jwt from 'jsonwebtoken'
 import jws from 'jws'
 import sanitizeHtmlLib from 'sanitize-html'
